@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Marketing Course in Shimla | Practical Training &amp; Placement Support</title>
+<meta name="description" content="Join the leading digital marketing institute in Shimla. Hands-on digital marketing training in Shimla covering SEO, Google Ads, Meta Ads, and AI tools with real projects and placement support.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --mist:#EDF2EF;
+    --mist-deep:#E1E9E4;
+    --pine:#16281F;
+    --deodar:#2F4F3E;
+    --amber:#C97A2B;
+    --slate:#5C7A8A;
+    --paper:#F7FAF8;
+    --line:#CBD8D1;
+
+    --coral:#E85D4C;
+    --teal:#1F9E8E;
+    --gold:#E0A835;
+    --violet:#6B5CA5;
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --maxw: 1180px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    background:var(--mist);
+    color:var(--pine);
+    font-family:var(--font-body);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{ max-width:100%; display:block; }
+  a{ color:inherit; }
+  ::selection{ background:var(--amber); color:var(--paper); }
+
+  :focus-visible{
+    outline:3px solid var(--amber);
+    outline-offset:3px;
+  }
+
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 24px; }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(237,242,239,0.9);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:76px;
+  }
+  .logo{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.3rem;
+    letter-spacing:0.01em;
+    display:flex; align-items:baseline; gap:8px;
+  }
+  .logo span{
+    font-family:var(--font-mono);
+    font-size:0.62rem;
+    letter-spacing:0.14em;
+    color:var(--slate);
+    text-transform:uppercase;
+    font-weight:500;
+  }
+  /* Replace the text inside .logo with your own <img> logo when ready */
+
+  .nav-links{
+    display:flex; align-items:center; gap:34px;
+    list-style:none; margin:0; padding:0;
+    font-size:0.95rem; font-weight:500;
+  }
+  .nav-links a{ text-decoration:none; opacity:0.85; }
+  .nav-links a:hover{ opacity:1; color:var(--deodar); }
+
+  .cta-btn{
+    background:linear-gradient(135deg, var(--coral), var(--amber));
+    color:var(--paper);
+    padding:11px 22px; border-radius:3px;
+    font-weight:600; font-size:0.9rem;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:filter 0.2s ease, transform 0.15s ease;
+  }
+  .cta-btn:hover{ filter:brightness(1.08); transform:translateY(-1px); }
+  .cta-btn.outline{
+    background:transparent; color:var(--pine); border:1px solid var(--pine);
+  }
+  .cta-btn.outline:hover{ background:var(--pine); color:var(--paper); border-color:var(--coral); }
+
+  .burger{
+    display:none; background:none; border:none; cursor:pointer;
+    width:40px; height:40px; flex-direction:column; align-items:center; justify-content:center; gap:5px;
+  }
+  .burger span{ width:22px; height:2px; background:var(--pine); display:block; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding:88px 0 40px;
+    background:
+      radial-gradient(circle at 85% -10%, rgba(232,93,76,0.16), transparent 55%),
+      radial-gradient(circle at -5% 30%, rgba(31,158,142,0.14), transparent 50%),
+      radial-gradient(circle at 60% 90%, rgba(224,168,53,0.12), transparent 55%);
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:48px;
+    align-items:center;
+  }
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:0.72rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--amber);
+    display:flex; align-items:center; gap:10px;
+    margin-bottom:22px;
+  }
+  .eyebrow::before{
+    content:''; width:26px; height:1px; background:var(--amber);
+  }
+  h1{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(2.4rem, 4.4vw, 3.6rem);
+    line-height:1.05;
+    letter-spacing:-0.01em;
+    margin:0 0 22px;
+  }
+  h1 em{
+    font-style:italic;
+    color:var(--deodar);
+  }
+  .hero p.lede{
+    font-size:1.08rem;
+    color:#2c3c34;
+    max-width:52ch;
+    margin:0 0 32px;
+  }
+  .hero-ctas{ display:flex; gap:16px; flex-wrap:wrap; margin-bottom:36px; }
+
+  .trust-row{
+    display:flex; gap:28px; flex-wrap:wrap;
+    font-family:var(--font-mono);
+    font-size:0.78rem;
+    color:var(--slate);
+  }
+  .trust-row strong{
+    display:block; font-family:var(--font-display); font-size:1.5rem; color:var(--pine); font-weight:600;
+  }
+
+  /* Signature graphic: ridge-line growth chart */
+  .ridge-wrap{ position:relative; }
+  .ridge-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:28px 24px 20px;
+  }
+  .ridge-card .cap{
+    display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--font-mono); font-size:0.72rem; color:var(--slate);
+    letter-spacing:0.06em; text-transform:uppercase; margin-bottom:14px;
+  }
+  .dot{ width:7px; height:7px; border-radius:50%; background:var(--amber); display:inline-block; margin-right:6px; }
+
+  @media (prefers-reduced-motion: no-preference){
+    .ridge-line{ stroke-dasharray:1000; stroke-dashoffset:1000; animation:draw 1.8s ease forwards 0.2s; }
+    .ridge-fill{ opacity:0; animation:fadein 1.2s ease forwards 1.4s; }
+  }
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  @keyframes fadein{ to{ opacity:1; } }
+
+  .ridge-labels{
+    display:flex; justify-content:space-between;
+    font-family:var(--font-mono); font-size:0.68rem; color:var(--slate);
+    margin-top:6px;
+  }
+
+  /* ---------- SECTION GENERIC ---------- */
+  section{ padding:88px 0; }
+  .section-head{ max-width:640px; margin:0 0 52px; }
+  .section-head .eyebrow{ margin-bottom:16px; }
+  h2{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(1.9rem, 3vw, 2.5rem);
+    letter-spacing:-0.01em;
+    margin:0 0 14px;
+  }
+  .section-head p{ color:#3a4a41; font-size:1.02rem; margin:0; }
+
+  /* ---------- WHY US ---------- */
+  .why-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .why-card{
+    background:var(--paper);
+    padding:32px 28px;
+  }
+  .why-card .num{
+    font-family:var(--font-mono); font-size:0.72rem; color:var(--amber);
+    letter-spacing:0.1em; margin-bottom:16px; display:block;
+  }
+  .why-card h3{
+    font-family:var(--font-display); font-size:1.2rem; font-weight:600; margin:0 0 10px;
+  }
+  .why-card p{ margin:0; color:#3a4a41; font-size:0.95rem; }
+
+  /* ---------- COURSES ---------- */
+  .courses-section{ background:var(--mist-deep); }
+  .course-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:22px;
+  }
+  .course-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:6px;
+    padding:26px 24px;
+    display:flex; flex-direction:column; height:100%;
+  }
+  .course-card .tag{
+    font-family:var(--font-mono); font-size:0.68rem; text-transform:uppercase;
+    letter-spacing:0.08em; color:var(--slate); margin-bottom:14px;
+  }
+  .course-card h3{
+    font-family:var(--font-display); font-size:1.25rem; font-weight:600; margin:0 0 10px;
+  }
+  .course-card p{ color:#3a4a41; font-size:0.92rem; margin:0 0 20px; flex-grow:1; }
+  .course-card .meta{
+    display:flex; justify-content:space-between;
+    border-top:1px solid var(--line); padding-top:14px;
+    font-family:var(--font-mono); font-size:0.72rem; color:var(--slate);
+  }
+
+  /* ---------- ABOUT / LOCAL ---------- */
+  .about-section{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:center;
+  }
+  .about-visual{
+    background:linear-gradient(155deg, var(--pine) 0%, var(--deodar) 55%, #1F5A4B 100%);
+    color:var(--paper);
+    border-radius:6px; padding:36px 30px; position:relative; overflow:hidden;
+  }
+  .about-visual::after{
+    content:''; position:absolute; inset:0;
+    background:
+      radial-gradient(circle at 80% 15%, rgba(232,93,76,0.28), transparent 55%),
+      radial-gradient(circle at 10% 90%, rgba(224,168,53,0.22), transparent 50%);
+  }
+  .about-visual h3{
+    font-family:var(--font-display); font-size:1.5rem; margin:0 0 12px; position:relative;
+  }
+  .about-visual p{ position:relative; color:#D7E4DC; font-size:0.95rem; margin:0 0 20px; }
+  .about-stats{ display:grid; grid-template-columns:1fr 1fr; gap:18px; position:relative; }
+  .about-stats div strong{ display:block; font-family:var(--font-display); font-size:1.7rem; }
+  .about-stats div span{ font-family:var(--font-mono); font-size:0.68rem; color:#AEC4B8; text-transform:uppercase; letter-spacing:0.06em; }
+
+  .about-copy p{ color:#2c3c34; font-size:1rem; margin:0 0 18px; }
+  .about-copy p strong{ color:var(--deodar); }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testi-section{ }
+  .testi-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .testi-card{
+    background:var(--paper); border:1px solid var(--line); border-radius:6px;
+    padding:26px 24px;
+  }
+  .testi-card p{ font-size:0.95rem; color:#2c3c34; margin:0 0 18px; font-style:italic; }
+  .testi-who{ display:flex; align-items:center; gap:12px; }
+  .avatar{
+    width:38px; height:38px; border-radius:50%;
+    background:var(--mist-deep); border:1px solid var(--line);
+    font-family:var(--font-mono); font-size:0.72rem; color:var(--slate);
+    display:flex; align-items:center; justify-content:center; font-weight:600;
+  }
+  .testi-who .name{ font-weight:600; font-size:0.9rem; }
+  .testi-who .role{ font-family:var(--font-mono); font-size:0.68rem; color:var(--slate); }
+
+  /* ---------- CONTACT ---------- */
+  .contact-section{ background:var(--mist-deep); }
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; }
+  .contact-info h2{ margin-bottom:16px; }
+  .contact-info p{ color:#3a4a41; margin:0 0 28px; max-width:44ch; }
+  .info-row{ display:flex; gap:14px; margin-bottom:18px; font-size:0.95rem; }
+  .info-row .k{ font-family:var(--font-mono); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--slate); width:90px; flex-shrink:0; padding-top:2px; }
+
+  form{ background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:30px; }
+  .field{ margin-bottom:18px; }
+  .field label{ display:block; font-family:var(--font-mono); font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--slate); margin-bottom:8px; }
+  .field input, .field textarea{
+    width:100%; padding:12px 14px; border:1px solid var(--line); border-radius:3px;
+    font-family:var(--font-body); font-size:0.95rem; background:var(--mist);
+    color:var(--pine);
+  }
+  .field textarea{ resize:vertical; min-height:96px; }
+  form .cta-btn{ width:100%; border:1px solid var(--pine); text-align:center; cursor:pointer; }
+
+  /* ---------- FOOTER ---------- */
+  footer{ border-top:1px solid var(--line); padding:48px 0 32px; }
+  .footer-grid{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:28px; margin-bottom:32px; }
+  .footer-brand .logo{ margin-bottom:10px; }
+  .footer-brand p{ color:var(--slate); font-size:0.88rem; max-width:34ch; margin:0; }
+  .footer-links{ display:flex; gap:56px; flex-wrap:wrap; }
+  .footer-col h4{ font-family:var(--font-mono); font-size:0.68rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--slate); margin:0 0 14px; }
+  .footer-col ul{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+  .footer-col a{ text-decoration:none; font-size:0.9rem; opacity:0.85; }
+  .footer-col a:hover{ opacity:1; }
+  .footer-bottom{
+    border-top:1px solid var(--line); padding-top:22px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px;
+    font-family:var(--font-mono); font-size:0.72rem; color:var(--slate);
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 880px){
+    .nav-links, .nav-ctas{ display:none; }
+    .burger{ display:flex; }
+    .hero-grid{ grid-template-columns:1fr; }
+    .why-grid{ grid-template-columns:1fr; }
+    .course-grid{ grid-template-columns:1fr; }
+    .about-section{ grid-template-columns:1fr; }
+    .testi-grid{ grid-template-columns:1fr; }
+    .contact-grid{ grid-template-columns:1fr; }
+    section{ padding:64px 0; }
+  }
+
+  .nav-ctas{ display:flex; gap:12px; align-items:center; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="logo">
+    <img src="iicea.in.png.webp" alt="IICEA Logo" height="34">
+</div>
+    <ul class="nav-links">
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="https://iicea.in/contact.php" class="cta-btn outline">Talk to Us</a>
+      <a href="https://iicea.in/contact.php" class="cta-btn">Enroll Now</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Admissions Open — Shimla Campus</div>
+      <h1>Learn digital marketing <em>the way the industry actually works.</em></h1>
+      <p class="lede">
+        A practical <strong>digital marketing course in Shimla</strong> built around live campaigns, real ad accounts, and AI tools — not just slides. Trusted as one of the most hands-on digital marketing training programs in Shimla for students and working professionals alike.
+      </p>
+      <div class="hero-ctas">
+        <a href="https://iicea.in/contact.php" class="cta-btn">Book a Free Counselling Call</a>
+        <a href="https://iicea.in/" class="cta-btn outline">View Courses</a>
+      </div>
+      <div class="trust-row">
+        <div><strong style="color:var(--coral);">500+</strong>Students trained</div>
+        <div><strong style="color:var(--teal);">12+</strong>Live tools &amp; platforms covered</div>
+        <div><strong style="color:var(--gold);">92%</strong>Placement &amp; freelance success</div>
+      </div>
+    </div>
+<div class="hero-image">
+    <img src="image/hero.webp" alt="IICEA Digital Marketing Course">
+</div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Why choose us</div>
+      <h2>Training built for the job market, not just the syllabus</h2>
+      <p>Every module in this digital marketing institute in Shimla is designed around what agencies and brands are actually hiring for in 2026.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" style="border-top:3px solid var(--coral);">
+        <span class="num" style="color:var(--coral);">01</span>
+        <h3>Live client projects</h3>
+        <p>Work on real ad accounts, real budgets, and real Google/Meta dashboards from week one — not simulations.</p>
+      </div>
+      <div class="why-card" style="border-top:3px solid var(--teal);">
+        <span class="num" style="color:var(--teal);">02</span>
+        <h3>AI-first curriculum</h3>
+        <p>Learn to use AI tools for content, SEO research, and campaign optimisation the way modern marketing teams do.</p>
+      </div>
+      <div class="why-card" style="border-top:3px solid var(--violet);">
+        <span class="num" style="color:var(--violet);">03</span>
+        <h3>Small batch mentoring</h3>
+        <p>Limited seats per batch so every learner gets direct feedback from trainers with agency experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses" class="courses-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="color:var(--teal);">Programs</div>
+      <h2>Digital marketing classes in Shimla, structured by career outcome</h2>
+      <p>Pick a focused track or the complete program — every course is built around portfolio-ready projects.</p>
+    </div>
+    <div class="course-grid">
+      <div class="course-card" style="border-top:3px solid var(--gold);">
+        <span class="tag" style="color:var(--gold);">Beginner Friendly</span>
+        <h3>Complete Digital Marketing Program</h3>
+        <p>SEO, Google Ads, Meta Ads, content, analytics and AI tools combined into one career-ready track — our flagship digital marketing course in Shimla.</p>
+        <div class="meta"><span>3 Months</span><span>Certificate + Portfolio</span></div>
+      </div>
+      <div class="course-card" style="border-top:3px solid var(--teal);">
+        <span class="tag" style="color:var(--teal);">Specialisation</span>
+        <h3>SEO &amp; Content Strategy</h3>
+        <p>Technical SEO, keyword research, and AI-assisted content built for how search engines rank pages in 2026.</p>
+        <div class="meta"><span>6 Weeks</span><span>Live Website Project</span></div>
+      </div>
+      <div class="course-card" style="border-top:3px solid var(--coral);">
+        <span class="tag" style="color:var(--coral);">Specialisation</span>
+        <h3>Performance Marketing (Google &amp; Meta Ads)</h3>
+        <p>Hands-on campaign setup, budgeting, and optimisation using real advertising accounts.</p>
+        <div class="meta"><span>6 Weeks</span><span>Live Ad Account</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-section">
+    <div class="about-visual">
+      <h3>Shimla's practical training ground</h3>
+      <p>Based right in Shimla, our campus is where classroom learning meets real client work — every batch runs live campaigns alongside the coursework.</p>
+      <div class="about-stats">
+        <div><strong style="color:var(--gold);">10+</strong><span>Batches trained</span></div>
+        <div><strong style="color:var(--coral);">15+</strong><span>Hiring partners</span></div>
+        <div><strong style="color:var(--teal);">1:1</strong><span>Mentor ratio focus</span></div>
+        <div><strong style="color:#fff;">2026</strong><span>Updated curriculum</span></div>
+      </div>
+    </div>
+    <div class="about-copy">
+      <div class="section-head" style="margin-bottom:20px;">
+        <div class="eyebrow">About the institute</div>
+        <h2>Why learners choose this digital marketing institute in Shimla</h2>
+      </div>
+      <p>Most institutes teach digital marketing as a set of disconnected lessons. Here, every learner in our <strong>digital marketing training in Shimla</strong> works on one continuous portfolio — a real website, a real ad campaign, and real search rankings — so what you learn is exactly what you can show an employer or client afterward.</p>
+      <p>Our trainers are practitioners first, teachers second: people who run live SEO and ad campaigns for clients and bring that same experience directly into the classroom.</p>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testi-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Student outcomes</div>
+      <h2>What our learners say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p>"The live ad account work made all the difference — I walked into interviews with an actual portfolio, not just a certificate."</p>
+        <div class="testi-who"><div class="avatar" style="background:var(--coral); color:var(--paper); border-color:var(--coral);">AR</div><div><div class="name">Ananya R.</div><div class="role">SEO Executive</div></div></div>
+      </div>
+      <div class="testi-card">
+        <p>"Best decision I made was joining a local batch instead of a random online course — the mentorship here was hands-on."</p>
+        <div class="testi-who"><div class="avatar" style="background:var(--teal); color:var(--paper); border-color:var(--teal);">VK</div><div><div class="name">Vikram K.</div><div class="role">Freelance Marketer</div></div></div>
+      </div>
+      <div class="testi-card">
+        <p>"I came in knowing nothing about ads. Left running Meta campaigns for two local businesses on my own."</p>
+        <div class="testi-who"><div class="avatar" style="background:var(--violet); color:var(--paper); border-color:var(--violet);">SP</div><div><div class="name">Sanya P.</div><div class="role">Performance Marketer</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <div class="eyebrow" style="color:var(--coral);">Get in touch</div>
+      <h2>Book your free counselling session</h2>
+      <p>Have questions about batch timings, fees, or which course is right for you? Reach out and our team will get back to you within a day.</p>
+      
+      <div class="info-row"><span class="k">Location</span><span>sunny villa, near st. Xavier school, North Oak, Sanjauli, Shimla, Himachal Pradesh 171006</span></div>
+      <div class="info-row"><span class="k">Phone</span><span>+62307 00689</span></div>
+      <div class="info-row"><span class="k">Email</span><span>info@iicea.com</span></div>
+      <div class="info-row"><span class="k">Hours</span><span>Mon–Sat, 9am–6pm</span></div>
+    </div>
+
+    <form action="https://iicea.in/contact.php" method="POST">
+      
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" placeholder="+91 00000 00000" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="field">
+        <label for="msg">What are you looking for?</label>
+        <textarea id="msg" name="message" placeholder="e.g. Complete digital marketing course, batch timings, fees..."></textarea>
+      </div>
+
+      <button type="submit" class="cta-btn">Request a Callback</button>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">IICEA<span></span></div>
+        <p>A practical digital marketing institute in Shimla helping students and professionals build real, job-ready skills.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#courses">Complete Program</a></li>
+            <li><a href="#courses">SEO &amp; Content</a></li>
+            <li><a href="#courses">Performance Marketing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Institute</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Summit Digital Academy, Shimla. All rights reserved.</span>
+      <span>Replace brand name &amp; logo with your own before publishing.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const burgerBtn = document.getElementById('burgerBtn');
+  const navLinks = document.querySelector('.nav-links');
+  const navCtas = document.querySelector('.nav-ctas');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = navLinks.style.display === 'flex';
+    navLinks.style.display = isOpen ? 'none' : 'flex';
+    navCtas.style.display = isOpen ? 'none' : 'flex';
+    if(!isOpen){
+      navLinks.style.cssText += 'flex-direction:column; position:fixed; top:76px; left:0; right:0; background:var(--paper); padding:24px; gap:20px; border-bottom:1px solid var(--line);';
+      navCtas.style.cssText += 'flex-direction:column; position:fixed; top:290px; left:0; right:0; background:var(--paper); padding:0 24px 24px; gap:12px; z-index:49;';
+    }
+    burgerBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+</script>
+
+</body>
+</html>
